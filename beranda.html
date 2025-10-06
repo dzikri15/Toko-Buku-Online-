@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Beranda - Inspirasi Buku</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* CSS Tambahan untuk Simulasi Masonry (Tata Letak Kolom) */
+        @media (min-width: 640px) { /* Tablet */
+            .masonry-layout {
+                column-count: 2; 
+                column-gap: 1.5rem; 
+            }
+        }
+        @media (min-width: 1024px) { /* Desktop */
+            .masonry-layout {
+                column-count: 3; 
+            }
+        }
+        .masonry-item {
+            display: inline-block; 
+            width: 100%;
+            margin-bottom: 1.5rem; 
+            break-inside: avoid; 
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-6 md:p-10">
+
+    <header class="text-center mb-10">
+        <h1 class="text-4xl font-bold text-blue-700">Inspirasi Buku Hari Ini</h1>
+        <p class="text-gray-600">Kumpulan rekomendasi buku terbaik BukuKita</p>
+        <nav class="mt-4">
+            [ <a href="index.html" class="text-blue-500 hover:text-blue-700 font-medium">Kembali ke Home</a> ]
+        </nav>
+    </header>
+
+  <div class="masonry-layout max-w-6xl mx-auto">
+        
+        <a href="https://komiku.org/solo-leveling-chapter-167/" target="_blank" class="masonry-item block bg-white rounded-xl shadow-xl overflow-hidden hover:shadow-2xl transform hover:scale-[1.02] transition duration-300 no-underline text-current">
+            <div>
+                <img src="bukufantasi.jpeg" alt="Cover Buku A" class="w-full object-cover">
+                <div class="p-4">
+                    <h3 class="text-lg font-semibold text-gray-800">Solo Leveling</h3>
+                    <p class="text-sm text-gray-500">Chugong</p>
+                </div>
+            </div>
+        </a>
+
+        <div class="masonry-item bg-white rounded-xl shadow-xl overflow-hidden cursor-pointer hover:shadow-2xl transform hover:scale-[1.02] transition duration-300">
+            <img src="novelsejarah.jpeg" alt="Cover Buku B" class="w-full object-cover">
+            <div class="p-4">
+                <h3 class="text-lg font-semibold text-gray-800">The Monster</h3>
+                <p class="text-sm text-gray-500">Naoki Urasawa</p>
+            </div>
+        </div>
+
+        <div class="masonry-item bg-white rounded-xl shadow-xl overflow-hidden cursor-pointer hover:shadow-2xl transform hover:scale-[1.02] transition duration-300">
+            <img src="martabakmanis.jpg" alt="Cover Buku C" class="w-full object-cover">
+            <div class="p-4">
+                <h3 class="text-lg font-semibold text-gray-800">Resep Martabak Manis</h3>
+                <p class="text-sm text-gray-500">Dzikri</p>
+            </div>
+        </div>
+        
+        <div class="masonry-item bg-white rounded-xl shadow-xl overflow-hidden cursor-pointer hover:shadow-2xl transform hover:scale-[1.02] transition duration-300">
+            <img src="panduan.jpeg" alt="Cover Buku D" class="w-full object-cover">
+            <div class="p-4">
+                <h3 class="text-lg font-semibold text-gray-800">Panduan Lengkap Kripto</h3>
+                <p class="text-sm text-gray-500">Ahli Investor</p>
+            </div>
+        </div>
+
+        <div class="masonry-item bg-white rounded-xl shadow-xl overflow-hidden cursor-pointer hover:shadow-2xl transform hover:scale-[1.02] transition duration-300">
+            <img src="selfimprove.jpeg" alt="Cover Buku E" class="w-full object-cover">
+            <div class="p-4">
+                <h3 class="text-lg font-semibold text-gray-800">Self Improvement</h3>
+                <p class="text-sm text-gray-500">Motivator</p>
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>
